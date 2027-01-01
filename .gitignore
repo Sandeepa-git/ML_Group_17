@@ -6,3 +6,9 @@ __pycache__/
 venv/
 .venv/
 .env
+
+fake_codenet/
+reports/outputs/
+data/Project_CodeNet/
+*.tar.gz
+__pycache__/

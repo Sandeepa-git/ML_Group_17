@@ -26,7 +26,7 @@ MODELS = {
     "dummy": (DummyClassifier, {"strategy": ["prior"]}),
     "random_forest": (RandomForestClassifier,
                       {"n_estimators": [200], "max_depth": [8, 14], "min_samples_leaf": [5, 20],
-                       "class_weight": ["balanced"], "random_state": [SEED], "n_jobs": [-1]}),
+                       "random_state": [SEED], "n_jobs": [-1]}),
     "grad_boost": (HistGradientBoostingClassifier,
                    {"learning_rate": [0.03, 0.1], "max_leaf_nodes": [15, 31],
                     "max_iter": [200], "random_state": [SEED]}),
